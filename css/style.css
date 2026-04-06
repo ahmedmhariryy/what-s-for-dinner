@@ -1,0 +1,286 @@
+* a {
+cursor: pointer;
+text-decoration: none;
+}
+body {
+font-family: "Nunito Sans", sans-serif;
+}
+h1,h2,h3,h4,h5,h6 {
+font-family: "Montserrat", sans-serif;}
+html {
+scroll-behavior: smooth;
+}
+:root {
+--main-color:oklch(95.4% .038 75.164);
+--other-color : oklch(55.1% .027 264.364);
+--third-color:oklch(70.5% .213 47.604);
+}
+.border-orange {
+border-bottom: 1px solid var(--main-color);
+}
+.text-gray{
+color: var(--other-color);
+}
+.icon-header{
+width: 50px;
+height: 50px;
+background-image:linear-gradient(135deg ,var(--third-color) 40% , oklch(63.7% .237 25.331) 85% 100%);
+border-radius: 50%;
+display: flex;
+justify-content: center;
+align-items: center;
+color: white;
+margin-right: 10px;
+}
+#header img{
+width:40px;
+border-radius: 50%;
+border: 2px solid oklch(83.7% .128 66.29);
+}
+#header a:hover i{
+color: oklch(64.6% .222 41.116);
+transition: 0.2s;
+}
+#header p{
+font-size: 14px;
+}
+
+
+
+
+
+
+
+
+#section-content .container{
+border: 1px solid oklch(75% .15 35/.3);
+border-radius: 15px;
+}
+#section-content{
+background-color: oklch(98.7% .026 102.212);
+}
+#section-content .inner{
+position: relative;
+width: 100%;
+height: 760px;
+}
+#section-content .inner img{
+width: 100%;
+height: 760px;
+border-top-left-radius: 15px;
+border-bottom-left-radius: 15px;
+}
+#section-content .review{
+position: absolute;
+top: 20px;
+left: 15px;
+background-color: white;
+padding: 5px 16px;
+border-radius: 25px;
+}
+.small-span{
+font-size: 14px;
+color: var(--other-color);
+}
+#section-content .serv{
+position: absolute;
+bottom: 20px;
+background-color: white;
+width: 90%;
+left: 50%;
+transform: translate(-50%);
+padding: 25px 20px;
+border-radius: 20px;
+bo
+}
+#section-content .serv .icon-color{
+color: var(--third-color);
+}
+#section-content .serv .icon-color-1{
+color: oklch(63.7% .237 25.331);
+}
+#section-content .serv .icon-color-2{
+color: oklch(62.3% .214 259.815);
+}
+#section-content .item {
+width: 100%;
+height: 760px;
+}
+#section-content .item .span-titel-1{
+padding: 2px 8px;
+background-color: oklch(96.2% .044 156.743);
+color: oklch(52.7% .154 150.069);
+font-size: 14px;
+border-radius: 15px;
+}
+#section-content .item .span-titel-2{
+padding: 2px 8px;
+background-color: oklch(93.2% .032 255.585);
+color: oklch(48.8% .243 264.376);
+font-size: 14px;
+border-radius: 15px;
+}
+#section-content .item .span-share{
+padding: 13px 11px;
+background-color: oklch(95.4% .038 75.164);
+border-radius: 10px;
+}
+#section-content .item .span-share:hover{
+background-color: oklch(90.1% .076 70.697);
+transition: 0.2s;
+}
+#section-content .item .time{
+border-left: 4px solid oklch(63.7% .237 25.331);
+background-color: oklch(97.1% .013 17.38);
+border-radius: 8px;
+}
+#section-content .item .time .pragragh-one{
+color: oklch(44.4% .177 26.899);
+}
+#section-content .item .time .pragragh-two{
+color: oklch(57.7% .245 27.325);
+}
+#section-content .item .nav-pills .nav-link.active {
+border-bottom: solid 2px oklch(64.6% .222 41.116);
+border-radius: 0%;
+padding: 15px 20px;
+background-color: white;
+color: oklch(64.6% .222 41.116) !important;
+font-weight: 700;
+}
+#section-content .item .nav-pills .nav-link {
+color: var(--other-color) !important;
+font-weight: 700;
+}
+#section-content .item ul{
+list-style: none;
+}
+#section-content .item .back-ground{
+background-color: oklch(98% .016 73.684);
+border-radius: 20px;
+}
+#section-content .item ul .number{
+width: 30px;
+height:30px;
+background-color: var(--third-color);
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+font-weight: 700;
+color: white;
+}
+#section-content .item ul .second-number{
+width: 40px;
+height:40px;
+background-color: var(--third-color);
+border-radius: 10px;
+display: flex;
+align-items: center;
+justify-content: center;
+font-weight: 700;
+color: white;
+}
+#section-content .item .food-fat{
+background-color: oklch(98.5% .002 247.839);
+padding: 20px;
+border-radius: 10px;
+}
+#section-content .item .food-fat-icon{
+width: 40px;
+height: 40px;
+background-color: oklch(95.4% .038 75.164);
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 10px;
+color: oklch(64.6% .222 41.116);
+}
+#section-content .item .font-width{
+font-weight: 800;
+font-size: 20px;
+}
+#section-content .item .food-fat-icon-blue{
+width: 40px;
+height: 40px;
+background-color: oklch(93.2% .032 255.585);
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 10px;
+color: oklch(54.6% .245 262.881);
+}
+#section-content .item .food-fat-icon-yellow{
+width: 40px;
+height: 40px;
+background-color: oklch(97.3% .071 103.193);
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 10px;
+color: oklch(68.1% .162 75.834);
+}
+#section-content .item .food-fat-icon-red{
+width: 40px;
+height: 40px;
+background-color: oklch(93.6% .032 17.717);
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 10px;
+color: oklch(57.7% .245 27.325);
+}
+#section-content .item .food-fat-icon-green{
+width: 40px;
+height: 40px;
+background-color: oklch(96.2% .044 156.743);
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 10px;
+color: oklch(62.7% .194 149.214);
+}
+#section-content .item .food-fat-icon-pink{
+width: 40px;
+height: 40px;
+background-color: oklch(94.8% .028 342.258);
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 10px;
+color: oklch(59.2% .249 .584);
+}
+#section-content .item .chefs{
+border-left: 4px solid oklch(82.8% .189 84.429);
+background-color: oklch(98.7% .022 95.277);
+border-radius: 8px;
+}
+#section-content .item .chefs .pragragh{
+color: oklch(37.3% .034 259.733);
+}
+hr{
+margin-top: -12px;
+color: rgba(0, 0, 0, 0.723);
+}
+#section-content .item .footer-button{
+padding: 12px 32px;
+border: none;
+background-image:linear-gradient(90deg ,var(--third-color)0% 35% , oklch(63.7% .237 25.331) 80% 100%);
+color: white;
+font-weight: 700;
+border-radius: 15px;
+margin-top: 30px;
+}
+#section-content .item .footer-button:hover{
+transform: scale(1.05);
+transition: 0.5s;
+background-image:linear-gradient(90deg ,var(--third-color)0% 10% , oklch(63.7% .237 25.331) 70% 100%);
+}
+
+
+
+/* .navbar img{
+width: 40px;
+border-radius: 50%;
+border: 2px solid oklch(83.7% .128 66.29);
+} */

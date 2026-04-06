@@ -1,0 +1,22 @@
+
+@media screen and (max-width:998px) {
+#section-content .inner img{
+border-top-left-radius: 15px;
+border-top-right-radius: 15px;
+border-bottom-left-radius: none;
+border-bottom-right-radius: none;
+}
+}
+
+
+@media screen and (min-width:768px) and (max-width:1024px) {
+
+}
+
+
+@media screen and (min-width:1024px) and (maX-width:1280px) {
+}
+
+
+@media screen and (min-width:1280px) and (maX-width:1420px){
+}
